@@ -21,6 +21,7 @@ default = ["std"]
 std = ["proptest/std"]
 
 [dependencies]
+log = "0.4"
 proptest = { version = "1.11.0", path = "../proptest", default-features = true, features = [
     "fork",
     "timeout",
