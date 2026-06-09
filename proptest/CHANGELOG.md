@@ -4,6 +4,14 @@
 
 - The minimum supported Rust version has been increased to 1.86.0.
 
+### New Features
+
+- Added the `proptest::statistics` module with `label`, `classify`, `collect`
+  and `measure` functions (in the spirit of QuickCheck's and PropEr's
+  homonymous facilities) for reporting the distribution of generated test
+  inputs. A summary is printed to stderr after a successful run, and the
+  aggregated data is available via `TestRunner::statistics()`.
+
 ### Bug Fixes
 
 - Fixed a panic when sampling from a single-point inclusive float range like `0.0..=0.0`. ([\#479](https://github.com/proptest-rs/proptest/issues/479))
